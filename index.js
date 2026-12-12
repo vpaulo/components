@@ -1,4 +1,4 @@
-import { load_css_from_string as e } from "@vp/common/load_css";
+import { load_css_from_string as e } from "@vp/common/load_css.js";
 // src/index.ts
 var t = [{
 	name: "Accordion",
