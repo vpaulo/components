@@ -1,0 +1,3 @@
+// src/accordion/accordion.css?inline
+var e = "@layer components{.accordion{border:1px solid #404040;border-radius:.5rem;overflow:hidden}.accordion__item+.accordion__item{border-top:1px solid #404040}.accordion__trigger{cursor:pointer;justify-content:space-between;align-items:center;padding:1rem;font-weight:600;list-style:none;display:flex}.accordion__trigger::-webkit-details-marker{display:none}.accordion__trigger:after{content:\"+\";font-size:1.125rem}.accordion__item[open] .accordion__trigger:after{content:\"−\"}.accordion__content{color:#a3a3a3;padding:0 1rem 1rem;font-size:.875rem}}";
+export { e as default };

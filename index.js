@@ -4,9 +4,9 @@ var t = [{
 	name: "Accordion",
 	package: "@vp/components/accordion/",
 	element: "",
-	load: () => import("@vp/components/accordion/accordion.js"),
+	load: () => import("./accordion/accordion.js"),
 	loadCSS: async () => {
-		let { default: t } = await import("@vp/components/accordion/accordion.css?inline");
+		let { default: t } = await import("./accordion-DLcedvHk.js");
 		return e(t);
 	}
 }];
