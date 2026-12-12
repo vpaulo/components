@@ -1,0 +1,40 @@
+@layer components {
+  .accordion {
+    border: 1px solid #404040;
+    border-radius: 0.5rem;
+    overflow: hidden;
+  }
+
+  .accordion__item + .accordion__item {
+    border-top: 1px solid #404040;
+  }
+
+  .accordion__trigger {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 1rem;
+    cursor: pointer;
+    font-weight: 600;
+    list-style: none;
+  }
+
+  .accordion__trigger::-webkit-details-marker {
+    display: none;
+  }
+
+  .accordion__trigger::after {
+    content: "+";
+    font-size: 1.125rem;
+  }
+
+  .accordion__item[open] .accordion__trigger::after {
+    content: "−";
+  }
+
+  .accordion__content {
+    padding: 0 1rem 1rem;
+    color: #a3a3a3;
+    font-size: 0.875rem;
+  }
+}
